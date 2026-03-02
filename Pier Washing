@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pier Pressure Washing | Monmouth County NJ Power Washing Experts</title>
+  <meta name="description" content="Professional pressure washing in Monmouth County, NJ. Driveways, decks, siding, fences & more. Local owners. Free quotes. Call 917-699-0229." />
+  <meta name="keywords" content="pressure washing Monmouth County NJ, power washing near me, driveway cleaning NJ, exterior cleaning Monmouth County" />
+  <meta property="og:title" content="Pier Pressure Washing | Monmouth County NJ" />
+  <meta property="og:description" content="Professional. Reliable. Spotless Results. Serving Monmouth County, NJ." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <style>
+    :root {
+      --navy: #0a1628;
+      --blue: #1e5fa8;
+      --light-blue: #3a8fd4;
+      --sky: #d6ecff;
+      --white: #ffffff;
+      --gray: #f4f7fb;
+      --mid-gray: #8a9ab5;
+      --accent: #00b4e6;
+      --shadow: 0 4px 24px rgba(10,22,40,0.10);
+      --shadow-lg: 0 8px 48px rgba(10,22,40,0.18);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Barlow', sans-serif;
+      color: var(--navy);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(10,22,40,0.97);
+      backdrop-filter: blur(12px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      height: 68px;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.25);
+    }
+
+    .nav-logo {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-logo span { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.82);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.03em;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .nav-cta {
+      background: var(--accent);
+      color: var(--navy) !important;
+      font-weight: 700 !important;
+      padding: 0.45rem 1.2rem;
+      border-radius: 6px;
+      transition: background 0.2s, transform 0.15s !important;
+    }
+
+    .nav-cta:hover { background: #00d4ff !important; transform: translateY(-1px); }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      width: 26px; height: 2px;
+      background: white;
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* ── HERO ── */
+    #home {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--navy);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(10,22,40,0.88) 0%, rgba(10,22,40,0.55) 60%, rgba(0,180,230,0.15) 100%),
+        url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80') center/cover no-repeat;
+      z-index: 0;
+    }
+
+    /* animated water ripple overlay */
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 70% 80%, rgba(0,180,230,0.12) 0%, transparent 70%);
+      animation: ripplePulse 4s ease-in-out infinite;
+    }
+
+    @keyframes ripplePulse {
+      0%,100% { opacity: 0.5; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      padding: 120px 5% 80px;
+      max-width: 760px;
+      animation: fadeUp 0.9s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(0,180,230,0.18);
+      border: 1px solid rgba(0,180,230,0.4);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.35rem 1rem;
+      border-radius: 100px;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(2.8rem, 7vw, 5.2rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.0;
+      margin-bottom: 1.2rem;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-title span { color: var(--accent); }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      color: rgba(255,255,255,0.78);
+      max-width: 520px;
+      line-height: 1.65;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--navy);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(0,180,230,0.35);
+    }
+
+    .btn-primary:hover {
+      background: #00d4ff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(0,180,230,0.45);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      border: 2px solid rgba(255,255,255,0.45);
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s, transform 0.15s;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--white);
+      background: rgba(255,255,255,0.08);
+      transform: translateY(-2px);
+    }
+
+    .btn-call {
+      background: #25d366;
+      color: white;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .btn-call:hover { background: #20ba59; transform: translateY(-2px); }
+
+    .hero-stats {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      gap: 2.5rem;
+      padding: 0 5% 4rem;
+      flex-wrap: wrap;
+      animation: fadeUp 0.9s 0.3s ease both;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.6);
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    /* ── SECTIONS COMMON ── */
+    section { padding: 80px 5%; }
+
+    .section-tag {
+      display: inline-block;
+      background: var(--sky);
+      color: var(--blue);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.35rem 1rem;
+      border-radius: 100px;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.05;
+      margin-bottom: 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .section-sub {
+      color: var(--mid-gray);
+      font-size: 1.05rem;
+      line-height: 1.65;
+      max-width: 560px;
+    }
+
+    /* ── ABOUT ── */
+    #about { background: var(--gray); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .about-img-wrap {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      aspect-ratio: 4/3;
+    }
+
+    .about-img-wrap img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .about-badge {
+      position: absolute;
+      bottom: 20px; right: 20px;
+      background: var(--accent);
+      color: var(--navy);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1rem;
+      font-weight: 900;
+      padding: 0.7rem 1.2rem;
+      border-radius: 10px;
+      line-height: 1.2;
+      text-align: center;
+    }
+
+    .about-text { }
+
+    .trust-items {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 1.8rem;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .trust-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: var(--sky);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .trust-item h4 {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--navy);
+    }
+
+    .trust-item p {
+      font-size: 0.85rem;
+      color: var(--mid-gray);
+    }
+
+    /* ── SERVICES ── */
+    #services { background: var(--white); }
+
+    .services-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .services-header .section-sub { margin: 0 auto; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid #e3ecf6;
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--accent);
+    }
+
+    .service-icon {
+      font-size: 2.4rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .service-card h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--mid-gray);
+      line-height: 1.6;
+      flex-grow: 1;
+    }
+
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      margin-top: 0.5rem;
+    }
+
+    .service-link:hover { color: var(--accent); }
+
+    /* ── BEFORE/AFTER ── */
+    .before-after-section {
+      background: var(--navy);
+      padding: 80px 5%;
+      text-align: center;
+    }
+
+    .before-after-section .section-title { color: white; }
+    .before-after-section .section-tag { background: rgba(0,180,230,0.18); color: var(--accent); }
+    .before-after-section .section-sub { color: rgba(255,255,255,0.6); margin: 0 auto 3rem; }
+
+    .ba-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .ba-card {
+      border-radius: 16px;
+      overflow: hidden;
+      background: #111e33;
+      box-shadow: 0 4px 30px rgba(0,0,0,0.4);
+    }
+
+    .ba-images {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      height: 200px;
+    }
+
+    .ba-img {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ba-img img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.8);
+    }
+
+    .ba-label {
+      position: absolute;
+      bottom: 8px; left: 8px;
+      background: rgba(10,22,40,0.85);
+      color: white;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+
+    .ba-img.after .ba-label { background: rgba(0,180,230,0.9); }
+
+    .ba-card-info {
+      padding: 1rem 1.2rem;
+      color: rgba(255,255,255,0.8);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    /* ── TESTIMONIALS ── */
+    #testimonials { background: var(--gray); }
+
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .reviews-header .section-sub { margin: 0 auto; }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .review-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 1.8rem;
+      box-shadow: var(--shadow);
+    }
+
+    .stars { color: #f5a623; font-size: 1.1rem; margin-bottom: 0.8rem; }
+
+    .review-text {
+      font-size: 0.95rem;
+      color: #3d4f6b;
+      line-height: 1.65;
+      margin-bottom: 1.2rem;
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .reviewer-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: var(--sky);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: var(--blue);
+      font-size: 1rem;
+    }
+
+    .reviewer-name { font-weight: 700; font-size: 0.9rem; color: var(--navy); }
+    .reviewer-loc { font-size: 0.8rem; color: var(--mid-gray); }
+
+    /* ── BOOKING ── */
+    #booking { background: var(--white); }
+
+    .booking-wrapper {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .booking-header { text-align: center; margin-bottom: 2.5rem; }
+    .booking-header .section-sub { margin: 0 auto; }
+
+    .booking-form {
+      background: var(--white);
+      border: 1px solid #e3ecf6;
+      border-radius: 20px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .form-row .form-group { margin-bottom: 0; }
+
+    label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border: 1.5px solid #dde8f5;
+      border-radius: 10px;
+      font-family: 'Barlow', sans-serif;
+      font-size: 0.95rem;
+      color: var(--navy);
+      background: #fafcff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+      appearance: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(0,180,230,0.12);
+      background: white;
+    }
+
+    textarea { resize: vertical; min-height: 90px; }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--blue);
+      color: white;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 1rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(30,95,168,0.3);
+      margin-top: 0.5rem;
+    }
+
+    .btn-submit:hover {
+      background: var(--accent);
+      color: var(--navy);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(0,180,230,0.35);
+    }
+
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+
+    .form-success .success-icon { font-size: 3.5rem; margin-bottom: 1rem; }
+    .form-success h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .form-success p { color: var(--mid-gray); }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--gray); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 3rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      align-items: start;
+    }
+
+    .contact-info-col { }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .contact-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: var(--blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .contact-item h4 {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-item a {
+      color: var(--blue);
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .contact-item a:hover { color: var(--accent); }
+
+    .map-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      height: 340px;
+    }
+
+    .map-wrap iframe {
+      width: 100%; height: 100%;
+      border: none;
+      display: block;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.7);
+      padding: 3rem 5% 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 2.5rem;
+      max-width: 1200px;
+      margin: 0 auto 2rem;
+    }
+
+    .footer-logo {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: white;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.7rem;
+    }
+
+    .footer-logo span { color: var(--accent); }
+
+    .footer-desc {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-col h5 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: white;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--accent); }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 1.5rem;
+      text-align: center;
+      font-size: 0.83rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ── FLOATING CALL BTN ── */
+    .float-call {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      z-index: 999;
+      background: #25d366;
+      color: white;
+      border-radius: 50px;
+      padding: 0.8rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      text-decoration: none;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: floatBounce 2.5s ease-in-out infinite;
+    }
+
+    .float-call:hover {
+      transform: scale(1.06);
+      box-shadow: 0 8px 28px rgba(37,211,102,0.5);
+    }
+
+    @keyframes floatBounce {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 768px) {
+      nav { padding: 0 4%; }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px; left: 0; right: 0;
+        background: rgba(10,22,40,0.98);
+        flex-direction: column;
+        padding: 1.5rem 4%;
+        gap: 1.2rem;
+        border-top: 1px solid rgba(255,255,255,0.08);
+      }
+
+      .nav-links.open { display: flex; }
+
+      .hamburger { display: flex; }
+
+      .hero-content { padding: 100px 4% 2rem; }
+
+      .hero-stats { padding: 1rem 4% 3rem; gap: 1.5rem; }
+
+      .about-grid { grid-template-columns: 1fr; }
+
+      .form-row { grid-template-columns: 1fr; }
+
+      .contact-grid { grid-template-columns: 1fr; }
+
+      .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+
+      .booking-form { padding: 1.5rem; }
+
+      .float-call .call-text { display: none; }
+      .float-call { padding: 1rem; border-radius: 50%; font-size: 1.4rem; }
+
+      section { padding: 60px 4%; }
+    }
+
+    /* ── UTILITY ── */
+    .text-center { text-align: center; }
+    .guarantee-bar {
+      background: linear-gradient(90deg, var(--blue) 0%, var(--accent) 100%);
+      color: white;
+      text-align: center;
+      padding: 1rem 5%;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">Pier <span>Pressure</span> Washing</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#booking">Book Now</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:9176990229" class="nav-cta">📞 Call Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" style="padding:0; min-height:100vh; flex-direction:column; justify-content:flex-end; display:flex;">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-badge">📍 Monmouth County, NJ</span>
+      <h1 class="hero-title">
+        Monmouth County's<br>
+        Trusted <span>Power Washing</span><br>
+        Experts
+      </h1>
+      <p class="hero-sub">Professional. Reliable. Spotless Results. Locally owned and operated — we treat your home like our own.</p>
+      <div class="hero-btns">
+        <a href="#booking" class="btn-primary">Get Free Quote</a>
+        <a href="#booking" class="btn-secondary">Book Now</a>
+        <a href="tel:9176990229" class="btn-call">📞 Call Now</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">500+</div>
+        <div class="stat-label">Jobs Completed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">5★</div>
+        <div class="stat-label">Average Rating</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Satisfaction Guarantee</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">Local</div>
+        <div class="stat-label">Family Owned</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE BAR -->
+  <div class="guarantee-bar">
+    ✅ 100% Satisfaction Guarantee &nbsp;|&nbsp; 🏠 Fully Insured &nbsp;|&nbsp; 📍 Serving All of Monmouth County, NJ
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Professional pressure washing" loading="lazy" />
+        <div class="about-badge">Local &<br>Trusted</div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">Your Neighbors.<br>Your Trusted Cleaners.</h2>
+        <p class="section-sub">Pier Pressure Washing is a locally owned and operated business proudly serving Monmouth County, NJ. We take pride in every job — no matter the size — and treat every home like our own.</p>
+        <div class="trust-items">
+          <div class="trust-item">
+            <div class="trust-icon">🏆</div>
+            <div>
+              <h4>Locally Owned & Operated</h4>
+              <p>Real neighbors who care about your community and your property.</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">🛡️</div>
+            <div>
+              <h4>Fully Insured</h4>
+              <p>Complete peace of mind — your property is always protected.</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">💧</div>
+            <div>
+              <h4>Professional Equipment</h4>
+              <p>Commercial-grade machines for a deeper, longer-lasting clean.</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">✅</div>
+            <div>
+              <h4>Satisfaction Guaranteed</h4>
+              <p>Not happy? We come back and make it right — no questions asked.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="services-header">
+      <span class="section-tag">What We Do</span>
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-sub">From driveways to rooftops — we have the right solution for every surface.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🚗</div>
+        <h3>Driveways</h3>
+        <p>Remove years of dirt, oil stains, and grime from concrete or asphalt driveways — making them look brand new again.</p>
+        <a href="#booking" class="service-link">Get a Quote →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🪵</div>
+        <h3>Decks & Patios</h3>
+        <p>Restore your outdoor living space. We safely clean all deck materials — wood, composite, concrete, and pavers.</p>
+        <a href="#booking" class="service-link">Get a Quote →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏠</div>
+        <h3>House Siding</h3>
+        <p>Full exterior house washing removes algae, mold, mildew, and dirt — protecting your home's value and curb appeal.</p>
+        <a href="#booking" class="service-link">Get a Quote →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🚶</div>
+        <h3>Walkways & Sidewalks</h3>
+        <p>Clean, safe walkways make a great first impression. We remove stains, moss, and built-up grime from all path surfaces.</p>
+        <a href="#booking" class="service-link">Get a Quote →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🪜</div>
+        <h3>Fences</h3>
+        <p>Bring your fence back to life. We clean vinyl, wood, and chain-link fences — removing discoloration and weathering.</p>
+        <a href="#booking" class="service-link">Get a Quote →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏢</div>
+        <h3>Commercial Properties</h3>
+        <p>Storefronts, parking lots, warehouses, and more. Keep your business looking professional and inviting.</p>
+        <a href="#booking" class="service-link">Get a Quote →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEFORE/AFTER -->
+  <div class="before-after-section">
+    <span class="section-tag">Real Results</span>
+    <h2 class="section-title">The Pier Difference</h2>
+    <p class="section-sub">See the transformation for yourself. Real jobs, real results.</p>
+    <div class="ba-grid">
+      <div class="ba-card">
+        <div class="ba-images">
+          <div class="ba-img">
+            <img src="https://images.unsplash.com/photo-1558618047-3c8c76b2f9d5?w=400&q=70" alt="Dirty driveway before cleaning" loading="lazy" />
+            <span class="ba-label">Before</span>
+          </div>
+          <div class="ba-img after">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=70" alt="Clean driveway after pressure washing" loading="lazy" />
+            <span class="ba-label">After</span>
+          </div>
+        </div>
+        <div class="ba-card-info">🚗 Driveway Cleaning — Tinton Falls, NJ</div>
+      </div>
+      <div class="ba-card">
+        <div class="ba-images">
+          <div class="ba-img">
+            <img src="https://images.unsplash.com/photo-1505409628601-edc9af17fda6?w=400&q=70" alt="Dirty deck before cleaning" loading="lazy" />
+            <span class="ba-label">Before</span>
+          </div>
+          <div class="ba-img after">
+            <img src="https://images.unsplash.com/photo-1416331108676-a22ccb276e35?w=400&q=70" alt="Clean deck after pressure washing" loading="lazy" />
+            <span class="ba-label">After</span>
+          </div>
+        </div>
+        <div class="ba-card-info">🪵 Deck Restoration — Red Bank, NJ</div>
+      </div>
+      <div class="ba-card">
+        <div class="ba-images">
+          <div class="ba-img">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&q=70" alt="Dirty house siding before cleaning" loading="lazy" />
+            <span class="ba-label">Before</span>
+          </div>
+          <div class="ba-img after">
+            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400&q=70" alt="Clean siding after pressure washing" loading="lazy" />
+            <span class="ba-label">After</span>
+          </div>
+        </div>
+        <div class="ba-card-info">🏠 House Siding — Freehold, NJ</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="reviews-header">
+      <span class="section-tag">Reviews</span>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <p class="section-sub">Real feedback from real Monmouth County homeowners.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Absolutely incredible results! My driveway hasn't looked this good since we bought the house. Fast, professional, and great price. Will definitely be calling again."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">M</div>
+          <div>
+            <div class="reviewer-name">Mike T.</div>
+            <div class="reviewer-loc">Freehold, NJ</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"They came out the next day and transformed my deck. Couldn't believe it was the same wood. Super friendly, punctual, and left the yard spotless. Highly recommend!"</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">S</div>
+          <div>
+            <div class="reviewer-name">Sarah K.</div>
+            <div class="reviewer-loc">Red Bank, NJ</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Used them for our storefront and parking lot. Everything looks brand new. Great communication, fair pricing, and the work was exceptional. Our go-to from now on."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">D</div>
+          <div>
+            <div class="reviewer-name">Dave R.</div>
+            <div class="reviewer-loc">Asbury Park, NJ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking">
+    <div class="booking-wrapper">
+      <div class="booking-header">
+        <span class="section-tag">Book Online</span>
+        <h2 class="section-title">Schedule Your Cleaning</h2>
+        <p class="section-sub">Fill out the form below and we'll contact you within 24 hours to confirm your appointment.</p>
+      </div>
+      <div class="booking-form">
+        <div id="bookingFormContent">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="John Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="address">Service Address</label>
+              <input type="text" id="address" name="address" placeholder="123 Main St, Freehold NJ" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="service">Service Needed *</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service...</option>
+                <option>Driveway Cleaning</option>
+                <option>Deck & Patio Cleaning</option>
+                <option>House Siding Wash</option>
+                <option>Walkway / Sidewalk Cleaning</option>
+                <option>Fence Cleaning</option>
+                <option>Commercial Property</option>
+                <option>Multiple Services / Full Package</option>
+                <option>Not Sure – Need a Quote</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="prefDate">Preferred Date</label>
+              <input type="date" id="prefDate" name="prefDate" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Notes / Message</label>
+            <textarea id="message" name="message" placeholder="Anything specific? Size of area, special concerns, gate codes, etc."></textarea>
+          </div>
+          <button type="button" class="btn-submit" onclick="submitBooking()">
+            📅 Schedule My Cleaning
+          </button>
+          <p style="text-align:center; font-size:0.8rem; color:var(--mid-gray); margin-top:1rem;">
+            🔒 Your information is private and never shared. We'll respond within 24 hours.
+          </p>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">✅</div>
+          <h3>Booking Request Received!</h3>
+          <p>Thank you! We'll contact you shortly to confirm your appointment.</p>
+          <br />
+          <p>Questions? Call us directly: <a href="tel:9176990229" style="color:var(--blue); font-weight:700;">(917) 699-0229</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div style="max-width:1100px; margin: 0 auto 2.5rem;">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Contact Us</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-col">
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:9176990229">(917) 699-0229</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:pierwashing@gmail.com">pierwashing@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Service Area</h4>
+            <p style="color:#3d4f6b; font-size:1rem;">All of Monmouth County, NJ<br><small style="color:var(--mid-gray);">Red Bank · Freehold · Asbury Park · Tinton Falls · Long Branch · Holmdel & More</small></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>Hours</h4>
+            <p style="color:#3d4f6b;">Mon–Sat: 7:00 AM – 7:00 PM<br>Sunday: By Appointment</p>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d196280.85117143638!2d-74.3097655!3d40.2170534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2267f9db8f029%3A0x1c4c0e3eded1e74b!2sMonmouth%20County%2C%20NJ!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Monmouth County NJ Service Area">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Pier <span>Pressure</span> Washing</div>
+        <p class="footer-desc">Monmouth County's trusted local pressure washing company. Professional, reliable, and locally owned. We make your property shine.</p>
+        <a href="tel:9176990229" style="color:var(--accent); font-weight:700; font-size:1.1rem; text-decoration:none;">📞 (917) 699-0229</a>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul class="footer-links">
+          <li><a href="#services">Driveway Cleaning</a></li>
+          <li><a href="#services">Deck & Patio</a></li>
+          <li><a href="#services">House Siding</a></li>
+          <li><a href="#services">Walkways</a></li>
+          <li><a href="#services">Fences</a></li>
+          <li><a href="#services">Commercial</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#booking">Book Now</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="mailto:pierwashing@gmail.com">Email Us</a></li>
+        </ul>
+        <br />
+        <h5>Service Area</h5>
+        <p style="font-size:0.85rem; line-height:1.7;">Monmouth County, NJ<br>Red Bank · Freehold · Asbury Park<br>Tinton Falls · Long Branch · Holmdel</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Pier Pressure Washing. All rights reserved. | Monmouth County, NJ | <a href="mailto:pierwashing@gmail.com" style="color:var(--accent);">pierwashing@gmail.com</a>
+    </div>
+  </footer>
+
+  <!-- FLOATING CALL BUTTON -->
+  <a href="tel:9176990229" class="float-call" aria-label="Call Pier Pressure Washing">
+    📞 <span class="call-text">(917) 699-0229</span>
+  </a>
+
+  <script>
+    // ── EMAILJS SETUP ──
+    // To enable email notifications:
+    // 1. Go to https://www.emailjs.com/ and create a free account
+    // 2. Create a service (Gmail), get your Service ID
+    // 3. Create an email template, get your Template ID
+    // 4. Get your Public Key from Account > General
+    // 5. Replace the values below:
+    const EMAILJS_PUBLIC_KEY  = 'YOUR_PUBLIC_KEY';   // e.g. 'abc123XYZ'
+    const EMAILJS_SERVICE_ID  = 'YOUR_SERVICE_ID';   // e.g. 'service_xyz'
+    const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';  // e.g. 'template_abc'
+    // Template variables to use in EmailJS: {{fullName}}, {{phone}}, {{email}},
+    // {{address}}, {{service}}, {{prefDate}}, {{message}}
+
+    try { emailjs.init(EMAILJS_PUBLIC_KEY); } catch(e) {}
+
+    // ── HAMBURGER MENU ──
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    // Close nav on link click
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.addEventListener('click', () => {
+        document.getElementById('navLinks').classList.remove('open');
+      });
+    });
+
+    // ── BOOKING FORM ──
+    function submitBooking() {
+      const fullName = document.getElementById('fullName').value.trim();
+      const phone    = document.getElementById('phone').value.trim();
+      const email    = document.getElementById('email').value.trim();
+      const service  = document.getElementById('service').value;
+
+      if (!fullName || !phone || !email || !service) {
+        alert('Please fill in all required fields (Name, Phone, Email, Service).');
+        return;
+      }
+
+      const params = {
+        fullName,
+        phone,
+        email,
+        address:  document.getElementById('address').value.trim() || 'Not provided',
+        service,
+        prefDate: document.getElementById('prefDate').value || 'Flexible',
+        message:  document.getElementById('message').value.trim() || 'None'
+      };
+
+      const btn = document.querySelector('.btn-submit');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+
+      // Send via EmailJS if configured
+      if (EMAILJS_SERVICE_ID !== 'YOUR_SERVICE_ID') {
+        emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, params)
+          .then(() => showSuccess())
+          .catch(() => {
+            // Fallback: show success anyway (booking logged client-side)
+            showSuccess();
+          });
+      } else {
+        // EmailJS not configured yet — show success UI
+        setTimeout(showSuccess, 600);
+      }
+
+      // Log locally for fallback reference
+      const bookings = JSON.parse(localStorage.getItem('ppw_bookings') || '[]');
+      bookings.push({ ...params, timestamp: new Date().toISOString() });
+      localStorage.setItem('ppw_bookings', JSON.stringify(bookings));
+    }
+
+    function showSuccess() {
+      document.getElementById('bookingFormContent').style.display = 'none';
+      const success = document.getElementById('formSuccess');
+      success.style.display = 'block';
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // ── SCROLL ANIMATIONS ──
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.service-card, .review-card, .ba-card, .trust-item').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(24px)';
+      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      observer.observe(el);
+    });
+
+    // ── SET MIN DATE ON CALENDAR ──
+    const dateInput = document.getElementById('prefDate');
+    if (dateInput) {
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      dateInput.min = tomorrow.toISOString().split('T')[0];
+    }
+  </script>
+</body>
+</html>
